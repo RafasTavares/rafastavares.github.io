@@ -1,0 +1,56 @@
+---
+import { languages } from '../i18n/ui';
+import { useTranslations, type Lang } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+  translationPath: string;
+}
+
+const { lang, translationPath } = Astro.props;
+const t = useTranslations(lang);
+
+const navByLang: Record<Lang, { href: string; label: string }[]> = {
+  pt: [
+    { href: '/', label: t('nav.home') },
+    { href: '/blog', label: t('nav.blog') },
+    { href: '/eventos', label: t('nav.events') },
+    { href: '/sobre', label: t('nav.about') },
+    { href: '/curriculo', label: t('nav.resume') },
+  ],
+  en: [
+    { href: '/en', label: t('nav.home') },
+    { href: '/en/blog', label: t('nav.blog') },
+    { href: '/en/events', label: t('nav.events') },
+    { href: '/en/about', label: t('nav.about') },
+    { href: '/en/resume', label: t('nav.resume') },
+  ],
+};
+
+const nav = navByLang[lang];
+const otherLang: Lang = lang === 'pt' ? 'en' : 'pt';
+---
+
+<header class="border-b border-neutral-200 dark:border-neutral-800">
+  <div class="mx-auto flex max-w-3xl items-center justify-between px-4 py-4">
+    <a href={lang === 'pt' ? '/' : '/en'} class="font-semibold tracking-tight text-neutral-900 dark:text-neutral-100">
+      Rafael Tavares
+    </a>
+    <nav class="flex items-center gap-4 text-sm">
+      {nav.map((item) => (
+        <a
+          href={item.href}
+          class="text-neutral-600 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-neutral-100"
+        >
+          {item.label}
+        </a>
+      ))}
+      <a
+        href={translationPath}
+        class="rounded border border-neutral-300 px-2 py-1 text-xs uppercase text-neutral-600 hover:border-neutral-400 hover:text-neutral-900 dark:border-neutral-700 dark:text-neutral-400 dark:hover:border-neutral-500 dark:hover:text-neutral-100"
+      >
+        {languages[otherLang]}
+      </a>
+    </nav>
+  </div>
+</header>

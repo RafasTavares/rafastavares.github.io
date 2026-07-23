@@ -1,0 +1,644 @@
+# Participações e organizações em eventos. Para adicionar uma nova, acrescente
+# um par de entradas (lang: pt e lang: en) com o mesmo translationKey.
+
+- id: front-in-aracaju-2016-pt
+  lang: pt
+  translationKey: front-in-aracaju-2016
+  title: "Front in Aracaju"
+  url: "http://www.frontinaracaju.com.br/"
+  date: 2016-12-03
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: front-in-aracaju-2016-en
+  lang: en
+  translationKey: front-in-aracaju-2016
+  title: "Front in Aracaju"
+  url: "http://www.frontinaracaju.com.br/"
+  date: 2016-12-03
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: devfest-ne-2016-pt
+  lang: pt
+  translationKey: devfest-ne-2016
+  title: "DevFest NE"
+  url: "https://devfestne.com.br/"
+  date: 2016-10-21
+  location: "Maceió - AL"
+  role: "Participante"
+- id: devfest-ne-2016-en
+  lang: en
+  translationKey: devfest-ne-2016
+  title: "DevFest NE"
+  url: "https://devfestne.com.br/"
+  date: 2016-10-21
+  location: "Maceió, AL, Brazil"
+  role: "Participant"
+
+- id: roadsec-aracaju-2016-pt
+  lang: pt
+  translationKey: roadsec-aracaju-2016
+  title: "Roadsec"
+  url: "http://roadsec.com.br/aracaju2016/"
+  date: 2016-06-07
+  location: "Aracaju - SE (Universidade Tiradentes)"
+  role: "Participante"
+- id: roadsec-aracaju-2016-en
+  lang: en
+  translationKey: roadsec-aracaju-2016
+  title: "Roadsec"
+  url: "http://roadsec.com.br/aracaju2016/"
+  date: 2016-06-07
+  location: "Aracaju, SE, Brazil (Universidade Tiradentes)"
+  role: "Participant"
+
+- id: semex-10-2016-pt
+  lang: pt
+  translationKey: semex-10-2016
+  title: "10° SEMEX (Semana de Extensão da Unit) - Extensão Universitária como Instrumento de Responsabilidade Social"
+  url: "http://eventos.unit.br/10semex/"
+  date: 2016-04-11
+  location: "Unit - Farolândia"
+  role: "Participante"
+- id: semex-10-2016-en
+  lang: en
+  translationKey: semex-10-2016
+  title: "10th SEMEX (UNIT Extension Week) - University Outreach as a Tool for Social Responsibility"
+  url: "http://eventos.unit.br/10semex/"
+  date: 2016-04-11
+  location: "UNIT - Farolândia campus, Aracaju, Brazil"
+  role: "Participant"
+
+- id: unit-game-day-2016-pt
+  lang: pt
+  translationKey: unit-game-day-2016
+  title: "Unit Game Day"
+  url: "http://unitgameday.azurewebsites.net"
+  date: 2016-05-07
+  location: "Unit - Farolândia"
+  role: "Participante"
+- id: unit-game-day-2016-en
+  lang: en
+  translationKey: unit-game-day-2016
+  title: "Unit Game Day"
+  url: "http://unitgameday.azurewebsites.net"
+  date: 2016-05-07
+  location: "UNIT - Farolândia campus, Aracaju, Brazil"
+  role: "Participant"
+
+- id: ultimate-sucatas-combat-2016-pt
+  lang: pt
+  translationKey: ultimate-sucatas-combat-2016
+  title: "Ultimate Sucatas Combat"
+  url: "http://uscunit.azurewebsites.net"
+  date: 2016-05-25
+  location: "Unit - Farolândia"
+  role: "Participante"
+- id: ultimate-sucatas-combat-2016-en
+  lang: en
+  translationKey: ultimate-sucatas-combat-2016
+  title: "Ultimate Sucatas Combat"
+  url: "http://uscunit.azurewebsites.net"
+  date: 2016-05-25
+  location: "UNIT - Farolândia campus, Aracaju, Brazil"
+  role: "Participant"
+
+- id: student-to-business-2015-nov-pt
+  lang: pt
+  translationKey: student-to-business-2015-nov
+  title: "Student to Business"
+  url: "http://www.microsoft.com/education/pt-br/leadership/Pages/Students-to-Business.aspx"
+  date: 2015-11-07
+  location: "Aracaju - SE (Universidade Tiradentes)"
+  role: "Instrutor"
+- id: student-to-business-2015-nov-en
+  lang: en
+  translationKey: student-to-business-2015-nov
+  title: "Student to Business"
+  url: "http://www.microsoft.com/education/pt-br/leadership/Pages/Students-to-Business.aspx"
+  date: 2015-11-07
+  location: "Aracaju, SE, Brazil (Universidade Tiradentes)"
+  role: "Instructor"
+
+- id: seminfo-12-2015-pt
+  lang: pt
+  translationKey: seminfo-12-2015
+  title: "12° SEMINFO \"Internet das Coisas\""
+  url: "http://12seminfo.azurewebsites.net/"
+  date: 2015-09-08
+  location: "Aracaju - SE (Universidade Tiradentes)"
+  role: "Instrutor - App móveis com FFx OS"
+- id: seminfo-12-2015-en
+  lang: en
+  translationKey: seminfo-12-2015
+  title: "12th SEMINFO \"Internet of Things\""
+  url: "http://12seminfo.azurewebsites.net/"
+  date: 2015-09-08
+  location: "Aracaju, SE, Brazil (Universidade Tiradentes)"
+  role: "Instructor – Mobile apps with Firefox OS"
+
+- id: tdc-2015-sp-online-pt
+  lang: pt
+  translationKey: tdc-2015-sp-online
+  title: "TDC 2015 | São Paulo Online"
+  url: "http://www.thedevelopersconference.com.br/tdc/2015/saopaulo/online"
+  date: 2015-07-21
+  location: "Online (SP)"
+  role: "Participante"
+- id: tdc-2015-sp-online-en
+  lang: en
+  translationKey: tdc-2015-sp-online
+  title: "TDC 2015 | São Paulo Online"
+  url: "http://www.thedevelopersconference.com.br/tdc/2015/saopaulo/online"
+  date: 2015-07-21
+  location: "Online (Brazil)"
+  role: "Participant"
+
+- id: student-to-business-2015-abr-pt
+  lang: pt
+  translationKey: student-to-business-2015-abr
+  title: "Student to Business"
+  url: "http://www.microsoft.com/education/pt-br/leadership/Pages/Students-to-Business.aspx"
+  date: 2015-04-18
+  location: "Aracaju - SE (Universidade Tiradentes)"
+  role: "Instrutor"
+- id: student-to-business-2015-abr-en
+  lang: en
+  translationKey: student-to-business-2015-abr
+  title: "Student to Business"
+  url: "http://www.microsoft.com/education/pt-br/leadership/Pages/Students-to-Business.aspx"
+  date: 2015-04-18
+  location: "Aracaju, SE, Brazil (Universidade Tiradentes)"
+  role: "Instructor"
+
+- id: encontro-webmaker-br-2015-pt
+  lang: pt
+  translationKey: encontro-webmaker-br-2015
+  title: "Encontro Webmaker Br."
+  date: 2015-06-14
+  location: "São Paulo - SP (EZ.)"
+  role: "Instrutor"
+- id: encontro-webmaker-br-2015-en
+  lang: en
+  translationKey: encontro-webmaker-br-2015
+  title: "Webmaker Br. Meetup"
+  date: 2015-06-14
+  location: "São Paulo, SP, Brazil (EZ.)"
+  role: "Instructor"
+
+- id: roadsec-aracaju-2015-pt
+  lang: pt
+  translationKey: roadsec-aracaju-2015
+  title: "Roadsec"
+  url: "http://roadsec.com.br/aracaju2015/"
+  date: 2015-06-13
+  location: "Aracaju - SE (Universidade Tiradentes)"
+  role: "Instrutor"
+- id: roadsec-aracaju-2015-en
+  lang: en
+  translationKey: roadsec-aracaju-2015
+  title: "Roadsec"
+  url: "http://roadsec.com.br/aracaju2015/"
+  date: 2015-06-13
+  location: "Aracaju, SE, Brazil (Universidade Tiradentes)"
+  role: "Instructor"
+
+- id: build-tour-15-sp-pt
+  lang: pt
+  translationKey: build-tour-15-sp
+  title: "//build/ Tour 15 - São Paulo"
+  url: "https://saopaulo.build15.com/"
+  date: 2015-05-21
+  location: "São Paulo - SP"
+  role: "Participante"
+- id: build-tour-15-sp-en
+  lang: en
+  translationKey: build-tour-15-sp
+  title: "//build/ Tour 15 - São Paulo"
+  url: "https://saopaulo.build15.com/"
+  date: 2015-05-21
+  location: "São Paulo, SP, Brazil"
+  role: "Participant"
+
+- id: flisol-2015-pt
+  lang: pt
+  translationKey: flisol-2015
+  title: "FLISoL - Festival Latino-Americano de Instalação de Software Livre"
+  url: "http://www.flisol.info/FLISOL2015/Brasil/Aracaju"
+  date: 2015-04-25
+  location: "Aracaju - SE (Universidade Tiradentes)"
+  role: "Participante"
+- id: flisol-2015-en
+  lang: en
+  translationKey: flisol-2015
+  title: "FLISoL - Latin American Free Software Installation Festival"
+  url: "http://www.flisol.info/FLISOL2015/Brasil/Aracaju"
+  date: 2015-04-25
+  location: "Aracaju, SE, Brazil (Universidade Tiradentes)"
+  role: "Participant"
+
+- id: sempescomp-2-2015-pt
+  lang: pt
+  translationKey: sempescomp-2-2015
+  title: "II SEMPESCOMP - Seminário de Pesquisa em Computação"
+  url: "http://gpitic.com.br/sempescom/?page_id=21"
+  date: 2015-04-23
+  location: "Aracaju - SE (Universidade Tiradentes)"
+  role: "Participante"
+- id: sempescomp-2-2015-en
+  lang: en
+  translationKey: sempescomp-2-2015
+  title: "2nd SEMPESCOMP - Computing Research Seminar"
+  url: "http://gpitic.com.br/sempescom/?page_id=21"
+  date: 2015-04-23
+  location: "Aracaju, SE, Brazil (Universidade Tiradentes)"
+  role: "Participant"
+
+- id: semex-9-2015-pt
+  lang: pt
+  translationKey: semex-9-2015
+  title: "9° SEMEX (Semana de Extensão da Unit) - Integração entre Formação Profissional e Cidadania"
+  url: "http://extensao.unit.br/blog/2015/02/20/semex-2015/"
+  date: 2015-03-16
+  location: "Unit - Farolândia"
+  role: "Participante"
+- id: semex-9-2015-en
+  lang: en
+  translationKey: semex-9-2015
+  title: "9th SEMEX (UNIT Extension Week) - Bridging Professional Training and Citizenship"
+  url: "http://extensao.unit.br/blog/2015/02/20/semex-2015/"
+  date: 2015-03-16
+  location: "UNIT - Farolândia campus, Aracaju, Brazil"
+  role: "Participant"
+
+- id: campus-party-2015-pt
+  lang: pt
+  translationKey: campus-party-2015
+  title: "Campus Party 2015"
+  url: "http://beta.campus-party.org/ediciones/brasil/"
+  date: 2015-02-03
+  location: "São Paulo - SP"
+  role: "Mozillian / Participante"
+- id: campus-party-2015-en
+  lang: en
+  translationKey: campus-party-2015
+  title: "Campus Party 2015"
+  url: "http://beta.campus-party.org/ediciones/brasil/"
+  date: 2015-02-03
+  location: "São Paulo, SP, Brazil"
+  role: "Mozillian / Participant"
+
+- id: papi-unit-envolva-se-2015-pt
+  lang: pt
+  translationKey: papi-unit-envolva-se-2015
+  title: "PAPI Unit - \"Envolva-se\""
+  url: "http://www.unit.br/blog/noticias/unit-programa-recepcao-aos-calouros/"
+  date: 2015-01-23
+  location: "Unit - Farolândia"
+  role: "Palestrante"
+- id: papi-unit-envolva-se-2015-en
+  lang: en
+  translationKey: papi-unit-envolva-se-2015
+  title: "PAPI Unit - \"Get Involved\""
+  url: "http://www.unit.br/blog/noticias/unit-programa-recepcao-aos-calouros/"
+  date: 2015-01-23
+  location: "UNIT - Farolândia campus, Aracaju, Brazil"
+  role: "Speaker"
+
+- id: meetup-mozilla-brasil-2014-pt
+  lang: pt
+  translationKey: meetup-mozilla-brasil-2014
+  title: "Meetup Mozilla Brasil 2014"
+  url: "https://wiki.mozilla.org/CommunityMeetupBrasil"
+  date: 2014-12-13
+  location: "Ribeirão Preto - SP"
+  role: "Mozillian"
+- id: meetup-mozilla-brasil-2014-en
+  lang: en
+  translationKey: meetup-mozilla-brasil-2014
+  title: "Mozilla Brazil Meetup 2014"
+  url: "https://wiki.mozilla.org/CommunityMeetupBrasil"
+  date: 2014-12-13
+  location: "Ribeirão Preto, SP, Brazil"
+  role: "Mozillian"
+
+- id: encontro-redes-3-2014-pt
+  lang: pt
+  translationKey: encontro-redes-3-2014
+  title: "III Encontro de Redes de Computadores - Security Day"
+  date: 2014-12-06
+  location: "Universidade Tiradentes - Campus Farolândia - Aracaju - SE"
+  role: "Participante"
+- id: encontro-redes-3-2014-en
+  lang: en
+  translationKey: encontro-redes-3-2014
+  title: "3rd Computer Networks Meetup - Security Day"
+  date: 2014-12-06
+  location: "Universidade Tiradentes - Farolândia campus, Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: front-in-maceio-2-edicao-2014-pt
+  lang: pt
+  translationKey: front-in-maceio-2-edicao-2014
+  title: "Front in Maceió - 2° Edição"
+  url: "http://frontinmaceio.com.br/"
+  date: 2014-11-13
+  location: "Maceió - AL"
+  role: "Mozillian"
+- id: front-in-maceio-2-edicao-2014-en
+  lang: en
+  translationKey: front-in-maceio-2-edicao-2014
+  title: "Front in Maceió - 2nd Edition"
+  url: "http://frontinmaceio.com.br/"
+  date: 2014-11-13
+  location: "Maceió, AL, Brazil"
+  role: "Mozillian"
+
+- id: feivest-14-2014-pt
+  lang: pt
+  translationKey: feivest-14-2014
+  title: "14° edição da FEIVEST (Feira de Vestibular da UNIT)"
+  url: "http://ww3.unit.br/feivest2013/"
+  date: 2014-11-01
+  location: "Stands dos cursos de TI - UNIT Campus Farolândia"
+  role: "Estudante Organizador"
+- id: feivest-14-2014-en
+  lang: en
+  translationKey: feivest-14-2014
+  title: "14th FEIVEST (UNIT College Fair)"
+  url: "http://ww3.unit.br/feivest2013/"
+  date: 2014-11-01
+  location: "IT programs' booths - UNIT Farolândia campus, Aracaju, Brazil"
+  role: "Student Organizer"
+
+- id: devfest-nordeste-aracaju-2014-pt
+  lang: pt
+  translationKey: devfest-nordeste-aracaju-2014
+  title: "DevFest Nordeste - Aracaju"
+  url: "http://2014.devfestne.com.br/"
+  date: 2014-10-18
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: devfest-nordeste-aracaju-2014-en
+  lang: en
+  translationKey: devfest-nordeste-aracaju-2014
+  title: "DevFest Nordeste - Aracaju"
+  url: "http://2014.devfestne.com.br/"
+  date: 2014-10-18
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: hackaju-2014-pt
+  lang: pt
+  translationKey: hackaju-2014
+  title: "Hackaju - Primeiro Hackathon de Aracaju"
+  url: "http://hackaju.com.br/"
+  date: 2014-08-13
+  location: "Aracaju - SE"
+  role: "Organizador — #hackaju"
+- id: hackaju-2014-en
+  lang: en
+  translationKey: hackaju-2014
+  title: "Hackaju - Aracaju's First Hackathon"
+  url: "http://hackaju.com.br/"
+  date: 2014-08-13
+  location: "Aracaju, SE, Brazil"
+  role: "Organizer — #hackaju"
+
+- id: seminfo-11-2014-pt
+  lang: pt
+  translationKey: seminfo-11-2014
+  title: "11° SEMINFO (Semana de Informática da UNIT)"
+  url: "http://www.unit.br/blog/noticias/seminfo-em-sua-11a-edicao/"
+  date: 2014-09-11
+  location: "Aracaju - SE"
+  role: "Estudante Organizador"
+- id: seminfo-11-2014-en
+  lang: en
+  translationKey: seminfo-11-2014
+  title: "11th SEMINFO (UNIT IT Week)"
+  url: "http://www.unit.br/blog/noticias/seminfo-em-sua-11a-edicao/"
+  date: 2014-09-11
+  location: "Aracaju, SE, Brazil"
+  role: "Student Organizer"
+
+- id: phonegap-bootcamp-aracaju-2014-pt
+  lang: pt
+  translationKey: phonegap-bootcamp-aracaju-2014
+  title: "PhoneGap Bootcamp - Aracaju"
+  url: "http://phonegapbootcamp.io/#/about"
+  date: 2014-08-07
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: phonegap-bootcamp-aracaju-2014-en
+  lang: en
+  translationKey: phonegap-bootcamp-aracaju-2014
+  title: "PhoneGap Bootcamp - Aracaju"
+  url: "http://phonegapbootcamp.io/#/about"
+  date: 2014-08-07
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: front-in-aracaju-rock-and-code-2014-pt
+  lang: pt
+  translationKey: front-in-aracaju-rock-and-code-2014
+  title: "Front in Aracaju - Rock and Code"
+  url: "http://frontinaracaju.com.br/"
+  date: 2014-08-02
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: front-in-aracaju-rock-and-code-2014-en
+  lang: en
+  translationKey: front-in-aracaju-rock-and-code-2014
+  title: "Front in Aracaju - Rock and Code"
+  url: "http://frontinaracaju.com.br/"
+  date: 2014-08-02
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: startup-weekend-aracaju-2014-pt
+  lang: pt
+  translationKey: startup-weekend-aracaju-2014
+  title: "Startup Weekend - Aracaju"
+  url: "http://aracaju.startupweekend.org/"
+  date: 2014-05-30
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: startup-weekend-aracaju-2014-en
+  lang: en
+  translationKey: startup-weekend-aracaju-2014
+  title: "Startup Weekend - Aracaju"
+  url: "http://aracaju.startupweekend.org/"
+  date: 2014-05-30
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: brapps-2014-pt
+  lang: pt
+  translationKey: brapps-2014
+  title: "BRAPPS - Brazilian Applications Seminar"
+  url: "http://brappsbrasil.com/"
+  date: 2014-04-25
+  location: "Brasília - DF"
+  role: "Participante — Seminário e Hackathon"
+- id: brapps-2014-en
+  lang: en
+  translationKey: brapps-2014
+  title: "BRAPPS - Brazilian Applications Seminar"
+  url: "http://brappsbrasil.com/"
+  date: 2014-04-25
+  location: "Brasília, DF, Brazil"
+  role: "Participant — Seminar and Hackathon"
+
+- id: semex-8-2014-pt
+  lang: pt
+  translationKey: semex-8-2014
+  title: "8° SEMEX (Semana de Extensão da Unit) - Criatividade e Inovação para o Desenvolvimento Local"
+  url: "http://ww3.unit.br/semex2014/"
+  date: 2014-03-24
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: semex-8-2014-en
+  lang: en
+  translationKey: semex-8-2014
+  title: "8th SEMEX (UNIT Extension Week) - Creativity and Innovation for Local Development"
+  url: "http://ww3.unit.br/semex2014/"
+  date: 2014-03-24
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: encontro-redes-2-2013-pt
+  lang: pt
+  translationKey: encontro-redes-2-2013
+  title: "II Encontro de Redes de Computadores - \"Network Optical Day\""
+  url: "http://www.unit.br/blog/noticias/unit-realiza-a-10a-seminfo/"
+  date: 2013-11-30
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: encontro-redes-2-2013-en
+  lang: en
+  translationKey: encontro-redes-2-2013
+  title: "2nd Computer Networks Meetup - \"Network Optical Day\""
+  url: "http://www.unit.br/blog/noticias/unit-realiza-a-10a-seminfo/"
+  date: 2013-11-30
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: seminfo-10-2013-pt
+  lang: pt
+  translationKey: seminfo-10-2013
+  title: "10° SEMINFO (Semana de Informática da UNIT)"
+  url: "http://www.unit.br/blog/noticias/unit-realiza-a-10a-seminfo/"
+  date: 2013-09-11
+  location: "Aracaju - SE"
+  role: "Estudante Organizador"
+- id: seminfo-10-2013-en
+  lang: en
+  translationKey: seminfo-10-2013
+  title: "10th SEMINFO (UNIT IT Week)"
+  url: "http://www.unit.br/blog/noticias/unit-realiza-a-10a-seminfo/"
+  date: 2013-09-11
+  location: "Aracaju, SE, Brazil"
+  role: "Student Organizer"
+
+- id: jornada-adobe-aracaju-2013-pt
+  lang: pt
+  translationKey: jornada-adobe-aracaju-2013
+  title: "Jornada Adobe - Aracaju"
+  url: "http://jornadaadobe.com/"
+  date: 2013-07-26
+  location: "Aracaju - SE"
+  role: "Participante — Mobile Apps/HTML5 Básico e Avançado"
+- id: jornada-adobe-aracaju-2013-en
+  lang: en
+  translationKey: jornada-adobe-aracaju-2013
+  title: "Jornada Adobe - Aracaju"
+  url: "http://jornadaadobe.com/"
+  date: 2013-07-26
+  location: "Aracaju, SE, Brazil"
+  role: "Participant — Basic & Advanced Mobile Apps/HTML5"
+
+- id: semex-7-2013-pt
+  lang: pt
+  translationKey: semex-7-2013
+  title: "7° SEMEX (Semana de Extensão da Unit) - A Diversidade Nos Move, as Extensões Nos Conectam"
+  url: "http://ww3.unit.br/semex2014/"
+  date: 2013-03-11
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: semex-7-2013-en
+  lang: en
+  translationKey: semex-7-2013
+  title: "7th SEMEX (UNIT Extension Week) - Diversity Moves Us, Outreach Connects Us"
+  url: "http://ww3.unit.br/semex2014/"
+  date: 2013-03-11
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: semex-6-2012-pt
+  lang: pt
+  translationKey: semex-6-2012
+  title: "6° SEMEX (Semana de Extensão da Unit) - Desenvolvimento Infantil e Seus Transtornos"
+  url: "http://ww3.unit.br/semex/"
+  date: 2012-03-12
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: semex-6-2012-en
+  lang: en
+  translationKey: semex-6-2012
+  title: "6th SEMEX (UNIT Extension Week) - Child Development and Its Disorders"
+  url: "http://ww3.unit.br/semex/"
+  date: 2012-03-12
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: 3kg-de-ti-v3-2011-ago-pt
+  lang: pt
+  translationKey: 3kg-de-ti-v3-2011-ago
+  title: "3Kg de TI v3"
+  url: "https://www.facebook.com/events/216807091697061/"
+  date: 2011-08-12
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: 3kg-de-ti-v3-2011-ago-en
+  lang: en
+  translationKey: 3kg-de-ti-v3-2011-ago
+  title: "3Kg de TI v3"
+  url: "https://www.facebook.com/events/216807091697061/"
+  date: 2011-08-12
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: semex-5-2011-pt
+  lang: pt
+  translationKey: semex-5-2011
+  title: "5° SEMEX (Semana de Extensão da Unit) - Extensão Universitária: a Prática Acadêmica Mudando Caminhos"
+  url: "http://ww3.unit.br/semex/"
+  date: 2011-04-11
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: semex-5-2011-en
+  lang: en
+  translationKey: semex-5-2011
+  title: "5th SEMEX (UNIT Extension Week) - University Outreach: Academic Practice Changing Paths"
+  url: "http://ww3.unit.br/semex/"
+  date: 2011-04-11
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"
+
+- id: 3kg-de-ti-v3-2011-mar-pt
+  lang: pt
+  translationKey: 3kg-de-ti-v3-2011-mar
+  title: "3Kg de TI v3"
+  url: "https://www.facebook.com/events/216807091697061/"
+  date: 2011-03-24
+  location: "Aracaju - SE"
+  role: "Participante"
+- id: 3kg-de-ti-v3-2011-mar-en
+  lang: en
+  translationKey: 3kg-de-ti-v3-2011-mar
+  title: "3Kg de TI v3"
+  url: "https://www.facebook.com/events/216807091697061/"
+  date: 2011-03-24
+  location: "Aracaju, SE, Brazil"
+  role: "Participant"

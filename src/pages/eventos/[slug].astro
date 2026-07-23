@@ -1,0 +1,31 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import { useTranslations } from '../../i18n/utils';
+
+export async function getStaticPaths() {
+  const talks = await getCollection('talks', ({ data }) => data.lang === 'pt');
+  return talks.map((talk) => ({
+    params: { slug: talk.data.translationKey },
+    props: { talk },
+  }));
+}
+
+const { talk } = Astro.props;
+const { Content } = await render(talk);
+
+const lang = 'pt' as const;
+const t = useTranslations(lang);
+
+const enTalks = await getCollection('talks', ({ data }) => data.lang === 'en');
+const hasEnTranslation = enTalks.some((tk) => tk.data.translationKey === talk.data.translationKey);
+const translationPath = hasEnTranslation ? `/en/events/${talk.data.translationKey}` : '/en/events';
+---
+
+<Layout title={`${talk.data.title} — Rafael Tavares`} description={talk.data.description} lang={lang} translationPath={translationPath}>
+  <a href="/eventos" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">← {t('events.title')}</a>
+  <h1 class="mt-4 text-3xl font-bold text-neutral-900 dark:text-neutral-100">{talk.data.title}</h1>
+  <div class="prose prose-neutral mt-8 max-w-none dark:prose-invert prose-a:text-neutral-900 dark:prose-a:text-neutral-100">
+    <Content />
+  </div>
+</Layout>

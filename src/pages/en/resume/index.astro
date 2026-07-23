@@ -1,0 +1,21 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { useTranslations } from '../../../i18n/utils';
+import { RESUME_URL } from '../../../consts';
+
+const lang = 'en' as const;
+const t = useTranslations(lang);
+---
+
+<Layout title={`${t('resume.title')} — Rafael Tavares`} description={t('resume.description')} lang={lang} translationPath="/curriculo">
+  <h1 class="mb-4 text-3xl font-bold text-neutral-900 dark:text-neutral-100">{t('resume.title')}</h1>
+  <p class="mb-8 max-w-prose text-neutral-600 dark:text-neutral-400">{t('resume.description')}</p>
+  <a
+    href={RESUME_URL}
+    target="_blank"
+    rel="noopener noreferrer"
+    class="inline-block rounded bg-neutral-900 px-5 py-3 text-sm font-medium text-white hover:bg-neutral-700 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-300"
+  >
+    {t('resume.cta')} →
+  </a>
+</Layout>

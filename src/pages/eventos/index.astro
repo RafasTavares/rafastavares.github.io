@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import { useTranslations } from '../../i18n/utils';
+
+const lang = 'pt' as const;
+const t = useTranslations(lang);
+
+const talks = (await getCollection('talks', ({ data }) => data.lang === lang));
+const participations = (await getCollection('events', ({ data }) => data.lang === lang)).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+
+const dateFormatter = new Intl.DateTimeFormat('pt-BR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+---
+
+<Layout title={`${t('events.title')} — Rafael Tavares`} description="Palestras, participações e organização de eventos de tecnologia." lang={lang} translationPath="/en/events">
+  <h1 class="mb-8 text-3xl font-bold text-neutral-900 dark:text-neutral-100">{t('events.title')}</h1>
+
+  <section class="mb-12">
+    <h2 class="mb-4 text-lg font-semibold text-neutral-900 dark:text-neutral-100">{t('events.talks')}</h2>
+    <ul class="space-y-4">
+      {talks.map((talk) => (
+        <li>
+          <a href={`/eventos/${talk.data.translationKey}`} class="block rounded border border-neutral-200 p-4 hover:border-neutral-400 dark:border-neutral-800 dark:hover:border-neutral-600">
+            <p class="font-medium text-neutral-900 dark:text-neutral-100">{talk.data.title}</p>
+            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{talk.data.description}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section>
+    <h2 class="mb-4 text-lg font-semibold text-neutral-900 dark:text-neutral-100">{t('events.participations')}</h2>
+    <ul class="space-y-3">
+      {participations.map((event) => (
+        <li class="flex flex-col gap-1 border-b border-neutral-200 pb-3 sm:flex-row sm:items-baseline sm:justify-between dark:border-neutral-800">
+          <div>
+            {event.data.url ? (
+              <a href={event.data.url} target="_blank" rel="noopener noreferrer" class="font-medium text-neutral-900 hover:underline dark:text-neutral-100">
+                {event.data.title}
+              </a>
+            ) : (
+              <span class="font-medium text-neutral-900 dark:text-neutral-100">{event.data.title}</span>
+            )}
+            <p class="text-sm text-neutral-500 dark:text-neutral-400">{event.data.location} · {event.data.role}</p>
+          </div>
+          <p class="whitespace-nowrap text-sm text-neutral-500 dark:text-neutral-400">{dateFormatter.format(event.data.date)}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Layout>

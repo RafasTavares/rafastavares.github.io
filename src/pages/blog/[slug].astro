@@ -1,0 +1,40 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import { useTranslations } from '../../i18n/utils';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog', ({ data }) => data.lang === 'pt');
+  return posts.map((post) => ({
+    params: { slug: post.data.translationKey },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+
+const lang = 'pt' as const;
+const t = useTranslations(lang);
+const dateFormatter = new Intl.DateTimeFormat('pt-BR', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+const enPosts = await getCollection('blog', ({ data }) => data.lang === 'en');
+const hasEnTranslation = enPosts.some((p) => p.data.translationKey === post.data.translationKey);
+const translationPath = hasEnTranslation ? `/en/blog/${post.data.translationKey}` : '/en/blog';
+---
+
+<Layout title={`${post.data.title} — Rafael Tavares`} description={post.data.description} lang={lang} translationPath={translationPath}>
+  <a href="/blog" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">← {t('blog.title')}</a>
+  <h1 class="mt-4 text-3xl font-bold text-neutral-900 dark:text-neutral-100">{post.data.title}</h1>
+  <p class="mt-2 text-sm text-neutral-500 dark:text-neutral-400">{dateFormatter.format(post.data.pubDate)}</p>
+  <div class="prose prose-neutral mt-8 max-w-none dark:prose-invert prose-a:text-neutral-900 dark:prose-a:text-neutral-100">
+    <Content />
+  </div>
+  {post.data.tags.length > 0 && (
+    <div class="mt-8 flex flex-wrap gap-2">
+      {post.data.tags.map((tag) => (
+        <span class="rounded-full bg-neutral-100 px-3 py-1 text-xs text-neutral-600 dark:bg-neutral-900 dark:text-neutral-400">{tag}</span>
+      ))}
+    </div>
+  )}
+</Layout>
