@@ -1,5 +1,5 @@
 ---
-title: "Leading Without the Title (Situational Leadership)"
+title: "Wartime Leadership"
 description: "A reflection on situational leadership from a team transition led without a direct manager present."
 pubDate: 2026-07-18
 lang: en

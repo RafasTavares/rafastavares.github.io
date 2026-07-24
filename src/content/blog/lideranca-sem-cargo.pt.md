@@ -1,5 +1,5 @@
 ---
-title: "Liderar sem o cargo (Situational Leadership)"
+title: "Liderança de tempos de guerra"
 description: "Uma reflexão sobre liderança situacional a partir de uma transição de time conduzida sem a liderança direta presente."
 pubDate: 2026-07-18
 lang: pt
