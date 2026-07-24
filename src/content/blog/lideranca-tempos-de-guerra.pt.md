@@ -3,7 +3,7 @@ title: "Liderança de tempos de guerra"
 description: "Uma reflexão sobre liderança situacional a partir de uma transição de time conduzida sem a liderança direta presente."
 pubDate: 2026-07-18
 lang: pt
-translationKey: lideranca-sem-cargo
+translationKey: lideranca-tempos-de-guerra
 tags: ["liderança", "tech-lead", "gestão"]
 ---
 
