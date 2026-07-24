@@ -1,6 +1,6 @@
 ---
 title: "Liderança de tempos de guerra"
-description: "Uma reflexão sobre liderança situacional a partir de uma transição de time conduzida sem a liderança direta presente."
+description: "Uma reflexão sobre liderança situacional e a decisão de agir quando o momento não pode esperar."
 pubDate: 2026-07-18
 lang: pt
 translationKey: lideranca-tempos-de-guerra
@@ -9,7 +9,7 @@ tags: ["liderança", "tech-lead", "gestão"]
 
 Ben Horowitz, em *The Hard Thing About Hard Things*, fala sobre a diferença entre um "CEO de tempos de paz" e um "CEO de tempos de guerra". Tempos de paz pedem processo. Tempos de guerra pedem decisão rápida, comunicação direta e alguém disposto a assumir a responsabilidade mesmo sem o título formal.
 
-Vivi uma versão disso recentemente. De férias, com minha liderança direta ausente, fui acionado para conduzir a saída de várias pessoas do time — cada uma em um estágio completamente diferente: algumas com meses de contexto, outras com poucos dias de casa, uma que ainda nem tinha começado de fato.
+Vivi uma versão disso recentemente, num momento em que a decisão não podia esperar. Assumi a frente da saída de várias pessoas do time — cada uma em um estágio completamente diferente: algumas com meses de contexto, outras com poucos dias de casa, uma que ainda nem tinha começado de fato.
 
 Não havia manual para aquela combinação específica. Só a decisão de assumir a frente, adaptar a comunicação ao momento de cada pessoa e manter tudo alinhado com quem cuidava da realocação.
 
