@@ -14,39 +14,37 @@ const participations = (await getCollection('events', ({ data }) => data.lang ==
 const dateFormatter = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 
-<Layout title={`${t('events.title')} — Rafael Tavares`} description="Talks, participations and organizing of tech events." lang={lang} translationPath="/eventos">
-  <h1 class="mb-8 text-3xl font-bold text-neutral-900 dark:text-neutral-100">{t('events.title')}</h1>
+<Layout title={`${t('events.title')} — Rafael Tavares`} description="Talks, participations and organizing of tech events." lang={lang} translationPath="/eventos" wide>
+  <h1 class="mb-8 font-display text-4xl font-extrabold text-fg">{t('events.title')}</h1>
 
-  <section class="mb-12">
-    <h2 class="mb-4 text-lg font-semibold text-neutral-900 dark:text-neutral-100">{t('events.talks')}</h2>
-    <ul class="space-y-4">
+  <section class="mb-14">
+    <h2 class="mb-4 text-xs font-semibold uppercase tracking-widest text-muted">{t('events.talks')}</h2>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {talks.map((talk) => (
-        <li>
-          <a href={`/en/events/${talk.data.translationKey}`} class="block rounded border border-neutral-200 p-4 hover:border-neutral-400 dark:border-neutral-800 dark:hover:border-neutral-600">
-            <p class="font-medium text-neutral-900 dark:text-neutral-100">{talk.data.title}</p>
-            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{talk.data.description}</p>
-          </a>
-        </li>
+        <a href={`/en/events/${talk.data.translationKey}`} class="rounded-2xl border border-border bg-surface p-5 transition-colors hover:border-accent">
+          <p class="font-bold text-fg">{talk.data.title}</p>
+          <p class="mt-1 text-sm text-muted">{talk.data.description}</p>
+        </a>
       ))}
-    </ul>
+    </div>
   </section>
 
   <section>
-    <h2 class="mb-4 text-lg font-semibold text-neutral-900 dark:text-neutral-100">{t('events.participations')}</h2>
+    <h2 class="mb-4 text-xs font-semibold uppercase tracking-widest text-muted">{t('events.participations')}</h2>
     <ul class="space-y-3">
       {participations.map((event) => (
-        <li class="flex flex-col gap-1 border-b border-neutral-200 pb-3 sm:flex-row sm:items-baseline sm:justify-between dark:border-neutral-800">
+        <li class="flex flex-col gap-1 border-b border-border pb-3 sm:flex-row sm:items-baseline sm:justify-between">
           <div>
             {event.data.url ? (
-              <a href={event.data.url} target="_blank" rel="noopener noreferrer" class="font-medium text-neutral-900 hover:underline dark:text-neutral-100">
+              <a href={event.data.url} target="_blank" rel="noopener noreferrer" class="font-semibold text-fg transition-colors hover:text-accent">
                 {event.data.title}
               </a>
             ) : (
-              <span class="font-medium text-neutral-900 dark:text-neutral-100">{event.data.title}</span>
+              <span class="font-semibold text-fg">{event.data.title}</span>
             )}
-            <p class="text-sm text-neutral-500 dark:text-neutral-400">{event.data.location} · {event.data.role}</p>
+            <p class="text-sm text-muted">{event.data.location} · {event.data.role}</p>
           </div>
-          <p class="whitespace-nowrap text-sm text-neutral-500 dark:text-neutral-400">{dateFormatter.format(event.data.date)}</p>
+          <p class="whitespace-nowrap text-sm text-muted">{dateFormatter.format(event.data.date)}</p>
         </li>
       ))}
     </ul>

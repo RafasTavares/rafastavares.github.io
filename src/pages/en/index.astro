@@ -2,45 +2,64 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import { useTranslations } from '../../i18n/utils';
-import { SITE_DESCRIPTION_EN } from '../../consts';
+import { SITE_DESCRIPTION_EN, SOCIAL_LINKS } from '../../consts';
 
 const lang = 'en' as const;
 const t = useTranslations(lang);
 
 const posts = (await getCollection('blog', ({ data }) => data.lang === lang))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 3);
+  .slice(0, 6);
+
+const dateFormatter = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 
-<Layout title="Rafael Tavares" description={SITE_DESCRIPTION_EN} lang={lang} translationPath="/">
-  <section class="mb-16">
-    <p class="text-sm text-neutral-500 dark:text-neutral-400">{t('home.hello')}</p>
-    <h1 class="mt-1 text-4xl font-bold tracking-tight text-neutral-900 dark:text-neutral-100">Rafael Tavares</h1>
-    <p class="mt-3 text-lg text-neutral-600 dark:text-neutral-400">{t('home.tagline')}</p>
-    <div class="mt-6 flex gap-3">
-      <a href="/en/events" class="rounded bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-700 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-neutral-300">
-        {t('home.viewEvents')}
-      </a>
-      <a href="/en/resume" class="rounded border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:border-neutral-400 dark:border-neutral-700 dark:text-neutral-300">
-        {t('nav.resume')}
-      </a>
+<Layout title="Rafael Tavares" description={SITE_DESCRIPTION_EN} lang={lang} translationPath="/" wide>
+  <section class="pb-16 text-center">
+    <div class="avatar mx-auto mb-7 flex h-32 w-32 items-center justify-center rounded-full text-4xl font-bold text-accent">
+      RT
+    </div>
+    <h1 class="text-balance font-display text-5xl font-extrabold tracking-tight text-fg sm:text-6xl">Rafael Tavares</h1>
+    <p class="mt-4 text-lg font-semibold text-accent">{t('home.tagline')}</p>
+    <p class="mx-auto mt-4 max-w-lg text-muted">
+      AI Tech Lead at Zup (Itaú), Aracaju, Brazil. I lead the migration of legacy systems to AWS using Python, Java, and generative AI.
+    </p>
+    <div class="mt-6 flex justify-center gap-5 text-sm text-muted">
+      <a href={SOCIAL_LINKS.github} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-accent">GitHub</a>
+      <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-accent">LinkedIn</a>
+      <a href={`mailto:${SOCIAL_LINKS.email}`} class="transition-colors hover:text-accent">Email</a>
     </div>
   </section>
 
   <section>
-    <h2 class="mb-4 text-xl font-semibold text-neutral-900 dark:text-neutral-100">{t('home.latestPosts')}</h2>
-    <ul class="space-y-4">
+    <h2 class="mb-5 text-xs font-semibold uppercase tracking-widest text-muted">{t('home.latestPosts')}</h2>
+    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {posts.map((post) => (
-        <li>
-          <a href={`/en/blog/${post.data.translationKey}`} class="block">
-            <p class="font-medium text-neutral-900 hover:underline dark:text-neutral-100">{post.data.title}</p>
-            <p class="text-sm text-neutral-500 dark:text-neutral-400">{post.data.description}</p>
+        <article class="flex flex-col gap-3 rounded-2xl border border-border bg-surface p-5">
+          {post.data.tags[0] && (
+            <span class="w-fit rounded-full bg-accent-strong/15 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-accent">
+              {post.data.tags[0]}
+            </span>
+          )}
+          <p class="text-xs text-muted">{dateFormatter.format(post.data.pubDate)}</p>
+          <h3 class="text-lg font-bold leading-snug text-fg">
+            <a href={`/en/blog/${post.data.translationKey}`} class="transition-colors hover:text-accent">{post.data.title}</a>
+          </h3>
+          <a href={`/en/blog/${post.data.translationKey}`} class="mt-auto text-sm font-semibold text-accent hover:underline">
+            {t('blog.readMore')} →
           </a>
-        </li>
+        </article>
       ))}
-    </ul>
-    <a href="/en/blog" class="mt-6 inline-block text-sm text-neutral-600 hover:underline dark:text-neutral-400">
-      {t('home.viewAllPosts')} →
-    </a>
+    </div>
+    <div class="mt-8 text-center">
+      <a href="/en/blog" class="text-sm font-semibold text-muted transition-colors hover:text-accent">{t('home.viewAllPosts')} →</a>
+    </div>
   </section>
 </Layout>
+
+<style>
+  .avatar {
+    background: radial-gradient(circle at 50% 35%, #4d1670, #14101c 72%);
+    box-shadow: 0 0 0 1px var(--color-border), 0 0 52px -6px rgba(138, 0, 196, 0.55);
+  }
+</style>

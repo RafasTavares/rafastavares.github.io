@@ -9,9 +9,10 @@ interface Props {
   description: string;
   lang: Lang;
   translationPath: string;
+  wide?: boolean;
 }
 
-const { title, description, lang, translationPath } = Astro.props;
+const { title, description, lang, translationPath, wide = false } = Astro.props;
 ---
 
 <!doctype html>
@@ -23,9 +24,9 @@ const { title, description, lang, translationPath } = Astro.props;
     <meta name="description" content={description} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
-  <body class="min-h-screen bg-white text-neutral-800 antialiased dark:bg-neutral-950 dark:text-neutral-200">
+  <body class="min-h-screen bg-bg text-fg antialiased">
     <Header lang={lang} translationPath={translationPath} />
-    <main class="mx-auto max-w-3xl px-4 py-12">
+    <main class={`mx-auto px-4 py-12 ${wide ? 'max-w-4xl' : 'max-w-2xl'}`}>
       <slot />
     </main>
     <Footer lang={lang} />

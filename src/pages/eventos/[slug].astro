@@ -23,9 +23,9 @@ const translationPath = hasEnTranslation ? `/en/events/${talk.data.translationKe
 ---
 
 <Layout title={`${talk.data.title} — Rafael Tavares`} description={talk.data.description} lang={lang} translationPath={translationPath}>
-  <a href="/eventos" class="text-sm text-neutral-500 hover:underline dark:text-neutral-400">← {t('events.title')}</a>
-  <h1 class="mt-4 text-3xl font-bold text-neutral-900 dark:text-neutral-100">{talk.data.title}</h1>
-  <div class="prose prose-neutral mt-8 max-w-none dark:prose-invert prose-a:text-neutral-900 dark:prose-a:text-neutral-100">
+  <a href="/eventos" class="text-sm font-semibold text-muted transition-colors hover:text-accent">← {t('events.title')}</a>
+  <h1 class="mt-4 text-balance font-display text-3xl font-extrabold text-fg sm:text-4xl">{talk.data.title}</h1>
+  <div class="prose prose-invert mt-8 max-w-none prose-headings:font-display prose-a:text-accent prose-a:no-underline prose-strong:text-fg hover:prose-a:underline">
     <Content />
   </div>
 </Layout>

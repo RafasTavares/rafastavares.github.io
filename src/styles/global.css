@@ -1,2 +1,15 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap');
 @plugin "@tailwindcss/typography";
+
+@theme {
+  --color-bg: #0b0910;
+  --color-surface: #161220;
+  --color-surface-hover: #1d1729;
+  --color-fg: #f1eef7;
+  --color-muted: #8d84a1;
+  --color-accent: #a238e0;
+  --color-accent-strong: #8a00c4;
+  --color-border: #261f34;
+  --font-display: "Baloo 2", ui-rounded, "SF Pro Rounded", sans-serif;
+}

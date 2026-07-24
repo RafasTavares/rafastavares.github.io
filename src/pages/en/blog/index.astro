@@ -13,17 +13,25 @@ const posts = (await getCollection('blog', ({ data }) => data.lang === lang)).so
 const dateFormatter = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 
-<Layout title={`${t('blog.title')} — Rafael Tavares`} description="Posts about tech, events and experiences." lang={lang} translationPath="/blog">
-  <h1 class="mb-8 text-3xl font-bold text-neutral-900 dark:text-neutral-100">{t('blog.title')}</h1>
-  <ul class="space-y-6">
+<Layout title={`${t('blog.title')} — Rafael Tavares`} description="Posts about tech, events and experiences." lang={lang} translationPath="/blog" wide>
+  <h1 class="mb-8 font-display text-4xl font-extrabold text-fg">{t('blog.title')}</h1>
+  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
     {posts.map((post) => (
-      <li class="border-b border-neutral-200 pb-6 dark:border-neutral-800">
-        <a href={`/en/blog/${post.data.translationKey}`}>
-          <p class="text-xs text-neutral-500 dark:text-neutral-400">{dateFormatter.format(post.data.pubDate)}</p>
-          <p class="mt-1 text-lg font-medium text-neutral-900 hover:underline dark:text-neutral-100">{post.data.title}</p>
-          <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-400">{post.data.description}</p>
+      <article class="flex flex-col gap-3 rounded-2xl border border-border bg-surface p-5">
+        {post.data.tags[0] && (
+          <span class="w-fit rounded-full bg-accent-strong/15 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-accent">
+            {post.data.tags[0]}
+          </span>
+        )}
+        <p class="text-xs text-muted">{dateFormatter.format(post.data.pubDate)}</p>
+        <h2 class="text-lg font-bold leading-snug text-fg">
+          <a href={`/en/blog/${post.data.translationKey}`} class="transition-colors hover:text-accent">{post.data.title}</a>
+        </h2>
+        <p class="line-clamp-2 text-sm text-muted">{post.data.description}</p>
+        <a href={`/en/blog/${post.data.translationKey}`} class="mt-auto text-sm font-semibold text-accent hover:underline">
+          {t('blog.readMore')} →
         </a>
-      </li>
+      </article>
     ))}
-  </ul>
+  </div>
 </Layout>
