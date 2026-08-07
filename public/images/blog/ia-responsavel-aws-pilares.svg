@@ -1,0 +1,109 @@
+<svg width="1080" height="1480" viewBox="0 0 1080 1480" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="18%" r="75%">
+      <stop offset="0%" stop-color="#1d1729" />
+      <stop offset="100%" stop-color="#0b0910" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a238e0" />
+      <stop offset="100%" stop-color="#8a00c4" />
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1080" height="1480" fill="url(#bgGlow)" />
+
+  <text x="540" y="80" text-anchor="middle" fill="#f1eef7" font-size="36" font-weight="700">IA Responsável</text>
+  <text x="540" y="118" text-anchor="middle" fill="#8d84a1" font-size="19">8 pilares da AWS e as ferramentas para cada um</text>
+
+  <!-- Row template: y_top = 190 + i*150, height 130 -->
+
+  <!-- 1. Justiça -->
+  <g>
+    <rect x="60" y="190" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="255" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="268" text-anchor="middle" font-size="34">⚖️</text>
+    <text x="210" y="246" fill="#f1eef7" font-size="26" font-weight="700">Justiça</text>
+    <text x="210" y="274" fill="#8d84a1" font-size="14">Fairness</text>
+    <rect x="650" y="225" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="262" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">SageMaker Clarify</text>
+  </g>
+
+  <!-- 2. Explicabilidade -->
+  <g>
+    <rect x="60" y="340" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="405" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="418" text-anchor="middle" font-size="34">🔍</text>
+    <text x="210" y="396" fill="#f1eef7" font-size="26" font-weight="700">Explicabilidade</text>
+    <text x="210" y="424" fill="#8d84a1" font-size="14">Explainability</text>
+    <rect x="650" y="375" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="412" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">Clarify (SHAP)</text>
+  </g>
+
+  <!-- 3. Privacidade e Segurança -->
+  <g>
+    <rect x="60" y="490" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="555" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="568" text-anchor="middle" font-size="34">🔒</text>
+    <text x="210" y="546" fill="#f1eef7" font-size="26" font-weight="700">Privacidade e Segurança</text>
+    <text x="210" y="574" fill="#8d84a1" font-size="14">Privacy &amp; Security</text>
+    <rect x="650" y="525" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="562" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">IAM + AWS KMS</text>
+  </g>
+
+  <!-- 4. Segurança operacional (Safety) -->
+  <g>
+    <rect x="60" y="640" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="705" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="718" text-anchor="middle" font-size="34">🛡️</text>
+    <text x="210" y="696" fill="#f1eef7" font-size="26" font-weight="700">Segurança operacional</text>
+    <text x="210" y="724" fill="#8d84a1" font-size="14">Safety</text>
+    <rect x="650" y="675" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="712" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">Bedrock Guardrails</text>
+  </g>
+
+  <!-- 5. Controlabilidade -->
+  <g>
+    <rect x="60" y="790" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="855" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="868" text-anchor="middle" font-size="34">🎛️</text>
+    <text x="210" y="846" fill="#f1eef7" font-size="26" font-weight="700">Controlabilidade</text>
+    <text x="210" y="874" fill="#8d84a1" font-size="14">Controllability</text>
+    <rect x="650" y="825" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="862" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">Bedrock Agents</text>
+  </g>
+
+  <!-- 6. Veracidade e Robustez -->
+  <g>
+    <rect x="60" y="940" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="1005" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="1018" text-anchor="middle" font-size="34">✅</text>
+    <text x="210" y="996" fill="#f1eef7" font-size="26" font-weight="700">Veracidade e Robustez</text>
+    <text x="210" y="1024" fill="#8d84a1" font-size="14">Veracity &amp; Robustness</text>
+    <rect x="650" y="975" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="1012" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">Bedrock Knowledge Bases</text>
+  </g>
+
+  <!-- 7. Governança -->
+  <g>
+    <rect x="60" y="1090" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="1155" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="1168" text-anchor="middle" font-size="34">📋</text>
+    <text x="210" y="1146" fill="#f1eef7" font-size="26" font-weight="700">Governança</text>
+    <text x="210" y="1174" fill="#8d84a1" font-size="14">Governance</text>
+    <rect x="650" y="1125" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="1162" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">CloudTrail + Logging</text>
+  </g>
+
+  <!-- 8. Transparência -->
+  <g>
+    <rect x="60" y="1240" width="960" height="130" rx="18" fill="#161220" stroke="#261f34" stroke-width="1.5" />
+    <circle cx="140" cy="1305" r="44" fill="#0b0910" stroke="url(#accentLine)" stroke-width="2.5" />
+    <text x="140" y="1318" text-anchor="middle" font-size="34">💡</text>
+    <text x="210" y="1296" fill="#f1eef7" font-size="26" font-weight="700">Transparência</text>
+    <text x="210" y="1324" fill="#8d84a1" font-size="14">Transparency</text>
+    <rect x="650" y="1275" width="340" height="60" rx="30" fill="#1d1729" stroke="#a238e0" stroke-width="1.5" />
+    <text x="820" y="1312" text-anchor="middle" fill="#e3c6fa" font-size="19" font-weight="600">AWS AI Service Cards</text>
+  </g>
+
+  <text x="540" y="1440" text-anchor="middle" fill="#8d84a1" font-size="16">Baseado nos treinamentos AWS de IA Responsável · rafaeltavares.tech</text>
+</svg>
