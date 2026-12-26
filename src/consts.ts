@@ -7,5 +7,4 @@ export const RESUME_URL = 'https://rafastavares.github.io/resume-cv';
 export const SOCIAL_LINKS = {
   github: 'https://github.com/rafastavares',
   linkedin: 'https://linkedin.com/in/rafastavares',
-  email: 'rafaeltavaresandrade@gmail.com',
 };
